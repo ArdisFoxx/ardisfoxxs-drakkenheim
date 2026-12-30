@@ -1,3 +1,5 @@
-2026/12/31-12:16:56.091 d988 Recovering log #210
-2026/12/31-12:16:56.107 d988 Delete type=0 #210
-2026/12/31-12:16:56.107 d988 Delete type=3 #208
+2026/12/31-12:49:15.772 dcf4 Recovering log #213
+2026/12/31-12:49:15.772 dcf4 Level-0 table #215: started
+2026/12/31-12:49:15.776 dcf4 Level-0 table #215: 28885 bytes OK
+2026/12/31-12:49:15.790 dcf4 Delete type=0 #213
+2026/12/31-12:49:15.790 dcf4 Delete type=3 #212

@@ -1,7 +1,6 @@
-Hooks.once('init', async function() {
+import * as clickTiles from "./click-tiles.js";
 
-});
-
-Hooks.once('ready', async function() {
-
+Hooks.once("init", () => {
+  game.modules.get("ardisfoxxs-drakkenheim").api = { open: clickTiles.open };
+  clickTiles.init();
 });

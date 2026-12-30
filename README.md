@@ -48,19 +48,24 @@ _Video tutorial for setting up the module:_
 
 The Landing Page scene is a jpeg, but in the folder "ardisfoxxs-drakkenheim/assets/UI/Landing Page" I've included the .psd file for it, so you can edit the playing cards with images of your own adventuring party. Just open the PSD file in Clipstudio Paint, Photoshop or whatever PSD editor you have access to (I recommend https://www.photopea.com/ its a free open source online PSD editor that doesn't require installation). Once you've made your edits, export the file in JPEG format and save it in the "ardisfoxxs-drakkenheim/assets/UI/Landing Page" folder, then edit the Landing Page scene and set your new scene background image.
 
-## Making the Landing Page Items Clickable
+## The Clickable Landing Page
 
-The Landing Page scene has a bunch of invisible tiles on it which trigger certain functions using Monk's Active Tile Triggers:
+The Landing Page works with no other modules. With the Token controls selected, click:
 
-* Clicking the gold bag opens the party loot vault
-* Clicking the candle opens the Sacred Flame lore page
-* Clicking the player cards open the player's personal journals
-* Clicking the astrolabe opens lore about delerium and the haze. These feature homebrew changes to contamination that make contamination usable in both PF2e and 5e
-* Clicking the maps opens them in an image view
-* The faction reputation sliders are all tiles that can be moved around, showing the PCs reputation with factions from nemesis > enemy > neutral > ally > champion
-* Diablo II sound effects on all the tile triggers
+* The gold bag to open the party sheet
+* The candle to open the Sacred Flame lore page
+* The faction banners to open each faction's lore page
+* The player cards to open the players' personal journals
+* The Drakkenheim and world maps to open their map pages
+* The delerium poster to go to the Emberwood scene (import Emberwood from AFD-Scenes first)
 
-Unfortunately when you import this module's content, the journals, scenes and macros may get new document IDs, which will cause the Landing Page tile triggers to break. Meaning you'll click them and nothing will happen. To fix that, select the Tile layer on the Foundry sidebar, then double click the invisible image tile you want to edit. Go to the Triggers tab and examine what the Action is that the token trigger is trying to do. Usually it will be running a Macro or opening a Journal which has a different ID than the one in your world - pointing it to the correct one in your world will fix it.
+The faction reputation sliders are all tiles that can be moved around, showing the PCs reputation with factions from nemesis > enemy > neutral > ally > champion.
+
+If you have Simple Quest, journals open in its window. If you don't, they open as normal Foundry journals. Players can only open what you have shared with them.
+
+**To change what a tile opens:** select the Tile layer on the Foundry sidebar, double click the invisible tile, and go to the Appearance tab. Under "Drakkenheim: Click Action", drag a journal, journal page, scene, actor, item, roll table or macro into the "Opens" box. You can make any other tile clickable the same way.
+
+If you imported the Landing Page before v1.0.9, import it again from AFD-Scenes to get these changes. A few of the other scenes still use Monk's Active Tile Triggers for their clickable tiles.
 
 Journals PSA: **DO NOT** give your players Ownership permission to the Quest or Lore journals, as this will give them access to view the ones you've marked as purple/hidden - they'll see all your spoilers!
 

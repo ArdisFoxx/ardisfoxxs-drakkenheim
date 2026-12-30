@@ -1,0 +1,4 @@
+/* Pointer over a clickable tile */
+#board.afd-clickable {
+  cursor: pointer !important;
+}

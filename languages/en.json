@@ -1,3 +1,12 @@
 {
-    "MODULE.hello": "hello"
+    "AFD.ClickTiles.Legend": "Drakkenheim: Click Action",
+    "AFD.ClickTiles.Enabled": "Clickable",
+    "AFD.ClickTiles.Target": "Opens",
+    "AFD.ClickTiles.TargetHint": "Drag a journal, journal page, scene, actor, item, roll table or macro here. Type \"party\" to open the party sheet.",
+    "AFD.ClickTiles.Sound": "Sound",
+    "AFD.ClickTiles.ImportFirst": "Import the scene \"{name}\" from the AFD-Scenes compendium first.",
+    "AFD.ClickTiles.NoPermission": "Your GM has not shared this with you yet.",
+    "AFD.ClickTiles.NoParty": "This world has no party actor yet.",
+    "AFD.ClickTiles.NotImported": "Your GM has not added this to the world yet.",
+    "AFD.ClickTiles.NotFound": "Could not find {uuid}."
 }
