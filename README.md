@@ -27,9 +27,15 @@ https://theripper93.com/module/macro-wheel
 
 # Installation Instructions
 
-Go to your compendiums and search for "AFD". Import the Landing Page scene folder, as well as all Journals, Macros and Roll Tables. The remaining Actors, Items, and Scenes, you can just leave in the compendiums and import them individually as needed (the less you import, the smoother your Foundry will run). If you want to utilize the included Playlists, import them too.
+1. In Foundry's setup screen, go to Add-on Modules > Install Module.
+2. Paste this into Manifest URL at the bottom and click Install:
+https://github.com/ArdisFoxx/ardisfoxxs-drakkenheim/releases/latest/download/module.json
+3. Put the whole Drakkenheim Additional Assets folder inside the assets folder in Foundry's Data folder (create "assets" if it isn't there). On Windows that's usually:
+%localappdata%\FoundryVTT\Data\assets\Drakkenheim Additional Assets
+4. Launch your world and turn on ArdisFoxx's Drakkenheim under Manage Modules.
+5. Open the Compendium tab, search "AFD", and import the Landing Page scene folder plus all Journals, Macros and Roll Tables. The Actors, Items, and Scenes, you can just leave in the compendiums and import them individually as needed (the less you import, the smoother your Foundry will run). If you want to utilize the included music Playlists, import them too.
 
-If the actor images and the scenes all appear broken, then you haven't emailed me your proof of purchase of the Drakkenheim book as outlined above. Do that.
+**If the actor images and the scenes all appear broken, then you haven't emailed me your proof of purchase of the Drakkenheim book as outlined above. Do that.**
 
 _Video tutorial for setting up the module:_
 [![Configuring ArdisFoxx's Drakkenheim](https://raw.githubusercontent.com/ArdisFoxx/ardisfoxxs-drakkenheim/40e2816f084d44c3bcc8ffac2fd50c7bf9e36206/assets/UI/Landing%20Page/AFD_YT_TUTORIAL.png)](https://www.youtube.com/watch?v=e_ep9VeGOE4)
