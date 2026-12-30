@@ -1,8 +1,8 @@
-2026/02/17-02:36:09.386239 e69fd37eefc0 Recovering log #62
-2026/02/17-02:36:09.392858 e69fd37eefc0 Delete type=0 #62
-2026/02/17-02:36:09.392883 e69fd37eefc0 Delete type=3 #60
-2026/02/17-02:37:33.666982 e69d52534fc0 Level-0 table #67: started
-2026/02/17-02:37:33.666994 e69d52534fc0 Level-0 table #67: 0 bytes OK
-2026/02/17-02:37:33.670011 e69d52534fc0 Delete type=0 #65
-2026/02/17-02:37:33.676329 e69d52534fc0 Manual compaction at level-0 from '!actors!0gksHzojv7x4lhWq' @ 72057594037927935 : 1 .. '!folders!qmXHqtbVEsyl0du3' @ 0 : 0; will stop at (end)
-2026/02/17-02:37:33.680289 e69d52534fc0 Manual compaction at level-1 from '!actors!0gksHzojv7x4lhWq' @ 72057594037927935 : 1 .. '!folders!qmXHqtbVEsyl0du3' @ 0 : 0; will stop at (end)
+2026/02/20-20:27:04.727611 e69fd3ffefc0 Recovering log #66
+2026/02/20-20:27:04.734921 e69fd3ffefc0 Delete type=0 #66
+2026/02/20-20:27:04.734946 e69fd3ffefc0 Delete type=3 #64
+2026/02/20-20:30:05.671804 e69d52534fc0 Level-0 table #71: started
+2026/02/20-20:30:05.671820 e69d52534fc0 Level-0 table #71: 0 bytes OK
+2026/02/20-20:30:05.674920 e69d52534fc0 Delete type=0 #69
+2026/02/20-20:30:05.678030 e69d52534fc0 Manual compaction at level-0 from '!actors!0gksHzojv7x4lhWq' @ 72057594037927935 : 1 .. '!folders!qmXHqtbVEsyl0du3' @ 0 : 0; will stop at (end)
+2026/02/20-20:30:05.726114 e69d52534fc0 Manual compaction at level-1 from '!actors!0gksHzojv7x4lhWq' @ 72057594037927935 : 1 .. '!folders!qmXHqtbVEsyl0du3' @ 0 : 0; will stop at (end)

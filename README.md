@@ -112,6 +112,6 @@ The rules below replace or amend the default rules for resting. Note that long r
 NB: These rules support the Diablo style gameplay Drakkenheim is suited for, and it encourages the PCs to stay in Emberwood for longer periods in between their trips to the city. Even the most fervent min-maxer will be encouraged to relax at the Red Lion Inn or the attached Bath House for *longer* than RAW minimum 8 hours of complete bed rest, so your PCs will have a chance to get to know your NPCs and each other.
 
 -----------------
-_Note that the Landing Page module previously required Lock View version 1.5.5 and Isometric Perspective module, but the latest versions of Landing Page use Foundry v13 and these other modules are not compatible, so the updated scenes have been configured not to use them._
+_Note that the Landing Page module previously required Lock View version 1.5.5 and Isometric Perspective module, but the latest versions of Landing Page use Foundry v13 and v14 and these other modules are not compatible, so the updated scenes have been configured not to use them._
 
 _Also note that the "ardisfoxxs-drakkenheim/assets/UI" folder also includes "Old" assets used in my previous module "Drakkenheim Landing Menu". I've left these in there in case they might be useful for you - some of them are used for this new module._
