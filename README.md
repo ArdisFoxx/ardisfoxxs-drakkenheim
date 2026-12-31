@@ -1,3 +1,5 @@
+***AI Disclosure**: None of this module was built using AI - but I did use Claude Opus 5.6 to patch a few issues with the module in release 1.08-1.09 to make it work with the current Foundry v14.*
+
 As a GM I've run Dungeons of Drakkenheim in 5e, PF2e and Daggerheart, including paid games for Startplaying.games. I wanted to share my PF2e conversions with other GMs. This module is the culmination of my continued efforts in making Drakkenheim in PF2e and Daggerheart the easy and fun as possible.
 
 The module includes Actors and Items for playing Drakkenheim campaigns in PF2e and Daggerheart (in development), as well as Scenes, Journals, Macros, Rolltables, Playlists and Sound Effects to enhance your Drakkenheim campaign into a premium experience. In order to publish this as a module I had to move the scene and actor images into new folders, which broke everything, so I've pretty much had to create the entire adventure from scratch. So the module is a work in progress, but I hope that the bones of what I've been able to put into this module help you get your campaign started.
